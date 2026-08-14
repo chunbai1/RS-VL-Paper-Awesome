@@ -1,72 +1,125 @@
-# Research Interests
+# RS-VL-Paper-Awesome
 
-- [Visual Backbone Design](docs/Backbone.md)
-- [Self-supervised Learning](docs/SSL.md)
-- [Semi-supervised Semantic Segmentation](docs/SSSS.md)
-- [Semi-supervised Object Detection](docs/SSOD.md)
-- Semi-supervised Change Detection
-- Domain Adaptive Semantic Segmentation
-- Domain Adaptive Object Detection
-- [Multimodal Semantic Segmentation](docs/MSS.md)
-- Multimodal Object Detection
-- Multimodal Change Detection
-- Drone-view / Remote Sensing Object Detection
-- Multi-task Learning
-- [Referring Image Segmentation](docs/RIS.md)
-- [Visual Grounding](docs/VG.md)
-- [Referring Expression Comprehension and Segmentation](docs/RECS.md)
-- Visual Question Answering
-- Vision-Language Models
-- Diffusion Models
+Curated paper atlas for remote sensing vision-language research.
 
-# RSFM
-**We build a unified deep learning framework, RSFM, dedicated to achieving remote sensing perception, generation, and interpretation in one library. RSFM splits and regularizes various scientific tasks into an intuitive and streamlined structure, aiming to provide researchers with a readable, easily editable, and beginner-friendly codebase. Within RSFM, researchers can freely mix and match model components from different tasks to explore their full potential. Although RSFM focuses on remote sensing data, it is not limited to this domain; it also seamlessly supports natural, medical, synthetic, and industrial data as well.**
-- Code: https://github.com/IPIU-XDU/RSFM
-- Contributors: [Xiaoqiang Lu](https://github.com/xiaoqiang-lu), [Qin Ma](https://github.com/chunbai1), [Jiamin Cao](https://github.com/JMcarrot), [Jing Zhang](https://github.com/Jerry-jing), [Xinyu Liu](https://github.com/xxxxyliu), [Chenyue Che](https://github.com/chenyueche), [Yanyan Zu](https://github.com/Zuyanyan), [Yanzhao Zhang](https://github.com/stuzyz), [Jinming Chai](https://github.com/JMcarrot), [Long Sun](https://github.com/JMcarrot)
-- Copyright (c) IPIU-XDU. All rights reserved.
+This repository collects and organizes papers on remote sensing vision-language learning, with an emphasis on single-image and temporal tasks that use text, language prompts, semantic attributes, knowledge graphs, CLIP-style models, multimodal large language models, or other vision-language alignment mechanisms.
 
-# Publication
+Repository name: `RS-VL-Paper-Awesome`
 
-## Conference
+## Scope
 
-- [AAAI](https://aaai.org/conference/aaai/), _Aug_.
-- [ICLR](https://iclr.cc/About), _Sep_.
-- [CVPR](https://cvpr.thecvf.com/), _Nov_.
-- [IJCAI](https://www.ijcai.org/), _Jan_.
-- [ICML](https://icml.cc/), _Feb_.
-- [ICCV](https://www.thecvf.com/), _Mar_.
-- [ECCV](https://eccv.ecva.net/), _Mar_.
-- [ACMMM](https://dl.acm.org/conference/mm), _Apr_.
-- [NIPS](https://neurips.cc/), _May_.
+The repository focuses on literature lists rather than model code. It is designed as a working reference for tracking research directions, publication years, paper links, code links, notes, and BibTeX entries.
 
-Note: Sorted approximatively by the deadline, the specific date is subject to the official website.
+Covered topics include:
 
-## Journal
+- Remote sensing vision-language foundation models
+- Image-text retrieval
+- Image captioning
+- Visual question answering
+- Text-aware scene classification
+- Language-guided object detection
+- Visual grounding and referring localization
+- Referring, reasoning, and language-guided segmentation
+- Temporal and aerial video vision-language understanding
 
-### [IEEE](https://ieeexplore.ieee.org/Xplore/home.jsp)
-- [TPAMI](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=34)
-- [GRSM](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=6245518)
-- [TIP](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=83)
-- [TNNLS](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=5962385)
-- [TCYB](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=6221036)
-- [TKDE](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=69)
-- [TMI](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=42)
-- [TMM](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=6046)
-- [TCSVT](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=76)
-- [TGRS](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=36)
+## Repository Structure
 
-### [ELSEVIER](https://www.elsevier.com/)
-- [IF](https://www.sciencedirect.com/journal/information-fusion)
-- [RSE](https://www.sciencedirect.com/journal/remote-sensing-of-environment)
-- [MIA](https://www.sciencedirect.com/journal/medical-image-analysis)
-- [ISPRS](https://www.sciencedirect.com/journal/isprs-journal-of-photogrammetry-and-remote-sensing)
-- [IS](https://www.sciencedirect.com/journal/information-sciences)
-- [JAG](https://www.sciencedirect.com/journal/international-journal-of-applied-earth-observation-and-geoinformation)
-- [PR](https://www.sciencedirect.com/journal/pattern-recognition)
-- [ESA](https://www.sciencedirect.com/journal/expert-systems-with-applications)
-- [KBS](https://www.sciencedirect.com/journal/knowledge-based-systems)
+```text
+docs/   Markdown literature lists
+xml/    Spreadsheet exports generated from selected Markdown lists
+```
 
-### [Springer](https://link.springer.com/)
-- [IJCV](https://link.springer.com/journal/11263)
+The Markdown files are the primary records. The `.xlsx` files are spreadsheet versions for filtering, sorting, and quick inspection.
 
-Note: Sorted approximatively by the impact factor.
+## Main Literature Lists
+
+| Topic | Markdown |
+|---|---|
+| Unified remote sensing vision-language foundation models | [2021-2026_遥感统一视觉语言基础模型_按时间排序_含数据集与综述.md](docs/2021-2026_遥感统一视觉语言基础模型_按时间排序_含数据集与综述.md) |
+| Image-text retrieval | [remote_sensing_image_text_retrieval_2021_2026_uniform_chronological_verified.md](docs/remote_sensing_image_text_retrieval_2021_2026_uniform_chronological_verified.md) |
+| Image captioning | [remote_sensing_image_captioning_2021_2026_uniform_chronological_verified.md](docs/remote_sensing_image_captioning_2021_2026_uniform_chronological_verified.md) |
+| Single-image VQA | [remote_sensing_single_image_vqa_2021_2026_uniform_format.md](docs/remote_sensing_single_image_vqa_2021_2026_uniform_format.md) |
+| Text-aware scene classification | [rs_single_image_text_aware_scene_classification.md](docs/rs_single_image_text_aware_scene_classification.md) |
+| Language-guided object detection | [rs_single_image_language_guided_remote_sensing_object_detection.md](docs/rs_single_image_language_guided_remote_sensing_object_detection.md) |
+| Visual grounding / referring localization | [rs_single_image_visual_grounding_methods.md](docs/rs_single_image_visual_grounding_methods.md) |
+| Referring and reasoning segmentation | [rs_single_image_referring_reasoning_segmentation.md](docs/rs_single_image_referring_reasoning_segmentation.md) |
+| Language-guided segmentation | [rs_single_image_language_guided_remote_sensing_segmentation.md](docs/rs_single_image_language_guided_remote_sensing_segmentation.md) |
+| Temporal vision-language papers | [remote_sensing_temporal_vision_language_2021_2026_preserve_all_reclassified_supplemented.md](docs/remote_sensing_temporal_vision_language_2021_2026_preserve_all_reclassified_supplemented.md) |
+| Aerial video vision-language papers | [remote_sensing_aerial_video_vision_language_2021_2026_preserve_all_reclassified_supplemented.md](docs/remote_sensing_aerial_video_vision_language_2021_2026_preserve_all_reclassified_supplemented.md) |
+
+## Spreadsheet Exports
+
+| Topic | Spreadsheet |
+|---|---|
+| Text-aware scene classification | [rs_single_image_text_aware_scene_classification_table.xlsx](xml/rs_single_image_text_aware_scene_classification_table.xlsx) |
+| Language-guided object detection | [rs_single_image_language_guided_remote_sensing_object_detection_table.xlsx](xml/rs_single_image_language_guided_remote_sensing_object_detection_table.xlsx) |
+| Visual grounding / referring localization | [rs_single_image_visual_grounding_methods_table.xlsx](xml/rs_single_image_visual_grounding_methods_table.xlsx) |
+| Referring and reasoning segmentation | [rs_single_image_referring_reasoning_segmentation_table.xlsx](xml/rs_single_image_referring_reasoning_segmentation_table.xlsx) |
+| Language-guided segmentation | [rs_single_image_language_guided_remote_sensing_segmentation_table.xlsx](xml/rs_single_image_language_guided_remote_sensing_segmentation_table.xlsx) |
+
+## Record Format
+
+Most Markdown records use the following format:
+
+````markdown
+**1. Paper Title,** ***Venue Year***
+- Paper: paper link
+- Code: code link or None
+- Note: short scope note
+```bibtex
+@article{citation_key,
+  title={...},
+  author={...},
+  journal={...},
+  year={...}
+}
+```
+````
+
+Spreadsheet exports generally include:
+
+- `No`
+- `SourceOrder`
+- `OriginalNo`
+- `Method`
+- `Title`
+- `HeadingTitle`
+- `Venue`
+- `Year`
+- `Paper`
+- `Code`
+- `Note`
+- `EntryType`
+- `CitationKey`
+- `Authors`
+- `Publication`
+- `DOI`
+- `BibTeX`
+
+## Curation Notes
+
+- Records are organized chronologically when possible.
+- Within the same year, some lists are alphabetized by title, while others preserve the latest manually curated order.
+- `None` or blank code links mean that no stable public implementation was recorded at the time of curation.
+- Some broader foundation-model, benchmark, review, or application papers are retained when they provide relevant vision-language evaluation or task framing.
+- Bibliographic metadata should be checked against the official paper page before formal citation.
+
+## Suggested Repository Rename
+
+If this project is moved out of its original fork history into a new repository, the recommended name is:
+
+```text
+RS-VL-Paper-Awesome
+```
+
+Alternative names:
+
+- `Remote-Sensing-Vision-Language-Papers`
+- `Awesome-RS-Vision-Language`
+- `RS-Vision-Language-Survey`
+
+`RS-VL-Paper-Awesome` is the selected name because it is concise, recognizable, and clearly signals a curated literature collection.
+
+## Disclaimer
+
+This repository is a literature curation resource. It does not claim ownership of the listed papers, codebases, or datasets. Please cite the original authors and official publications when using any referenced work.
